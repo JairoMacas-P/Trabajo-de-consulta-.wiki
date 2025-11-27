@@ -1,26 +1,16 @@
-# Método de Simpson 1/3 con Higher Order Functions en Scala
+# Trabajo de consulta – Método de Simpson 1/3
 
-Este proyecto implementa el método numérico de Simpson 1/3 utilizando programación funcional en Scala.  
-El objetivo principal es aplicar Higher Order Functions (funciones de orden superior) para aproximar integrales definidas y calcular el error respecto a valores esperados.
+Bienvenido a la wiki del proyecto. Aquí encontrarás una explicación clara y resumida sobre cómo se aplicó el método numérico de Simpson 1/3 utilizando funciones de orden superior en Scala.  
+El objetivo es mostrar cómo se aproxima el valor de varias integrales definidas y cómo se calcula el error entre el valor esperado y el obtenido por el método.
 
-## Contenido de la Wiki
+## ¿Qué encontrarás?
 
-- **Método de Simpson 1/3**  
-  Explicación del método numérico utilizado.
+- Una explicación sencilla del **método de Simpson 1/3**.
+- Una breve descripción sobre qué son las **Higher Order Functions** y cómo se usan en Scala.
+- Las **integrales trabajadas** en el proyecto.
+- Cómo se calcula el **error** entre valores reales y aproximados.
+- Indicaciones para **ejecutar el programa**.
+- El **código fuente** completo del proyecto.
 
-- **Higher Order Functions**  
-  Concepto y su aplicación dentro del proyecto.
+Esta documentación sirve como apoyo al código que está en el repositorio y forma parte del trabajo solicitado.
 
-- **Integrales aproximadas**  
-  Las siete integrales solicitadas en el trabajo.
-
-- **Cálculo del error**  
-  Fórmula usada para comparar valores obtenidos vs esperados.
-
-- **Ejecución del proyecto**  
-  Cómo correr el programa desde Scala o IntelliJ.
-
-- **Código fuente**  
-  Implementación completa en Scala.
-
-Esta documentación cumple con los requisitos del trabajo de consulta.
